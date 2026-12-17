@@ -1,0 +1,12 @@
+AURORA CALÇADOS — ATUALIZAÇÃO DO CATÁLOGO
+
+1. Faça uma cópia de segurança da pasta atual do site.
+2. Copie index.html, style.css e script.js desta pasta para a pasta principal do site, substituindo os arquivos antigos.
+3. Copie as imagens da pasta Imagens deste pacote para a pasta Imagens que você já usa. Se o Windows perguntar, mantenha os arquivos antigos e adicione os novos.
+4. Não apague as fotos e vídeos antigos: o HTML ainda utiliza os arquivos caramelo1.jpg, sandalia-aurora1.jpg e os demais arquivos originais.
+5. Abra index.html para conferir.
+
+Modelos adicionados: Luna White, Rasteira Caramelo Tira Dourada, Chinelo Madri, Slingback Roma Tela Preto, Sandália Lisboa, Sapatilha Primavera, Sandália Lorena e Bella Gold.
+WhatsApp mantido: (19) 99341-4808.
+
+Observação: a versão de HTML que você enviou ainda não tinha um card Bella Gold, então ela foi adicionada com as duas fotos novas.

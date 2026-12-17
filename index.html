@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurora Calçados | Vitrine Oficial</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Cabeçalho & Apresentação da Marca Aurora -->
+  <header class="brand-header" id="inicio">
+    <div class="container brand-header__inner">
+      <a href="#inicio" class="brand-logo" aria-label="Aurora Calçados">
+        <span class="brand-logo__title">AURORA</span>
+        <span class="brand-logo__subtitle">CALÇADOS</span>
+      </a>
+      <p class="brand-intro">
+        Peças selecionadas para acompanhar você com leveza, presença e acabamento cuidadoso em cada detalhe. Escolha seu modelo favorito, veja fotos e vídeos reais e fale direto pelo WhatsApp.
+      </p>
+    </div>
+  </header>
+
+  <main>
+    <!-- Vitrine Principal com 2 Linhas de Produtos -->
+    <section class="catalog-section" aria-label="Catálogo de produtos Aurora">
+      <div class="container">
+        <div class="section-heading">
+          <h1>Catálogo de Coleções</h1>
+          <p>Escolha seu modelo favorito e encomende diretamente pelo nosso WhatsApp</p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filtrar linhas de produtos">
+          <button type="button" class="filter-btn is-active" data-filter="todos">Todos os Modelos</button>
+          <button type="button" class="filter-btn" data-filter="sapatilhas">Sapatilhas</button>
+          <button type="button" class="filter-btn" data-filter="sandalias">Sandálias</button>
+        </div>
+
+        <div class="products-grid">
+          <article class="product-card" data-category="sapatilhas" data-product="Slingback Ouro">
+            <div class="media-stage">
+              <div class="media-display" data-stage="slingbackouro">
+              <img src="Imagens/slingback-ouro-1.jpg" alt="Slingback Ouro - foto 1" class="media-item is-active" loading="eager">
+              <img src="Imagens/slingback-ouro-2.jpg" alt="Slingback Ouro - foto 2" class="media-item" loading="lazy">
+              <img src="Imagens/slingback-ouro-3.jpg" alt="Slingback Ouro - foto 3" class="media-item" loading="lazy">
+              </div>
+              <button type="button" class="expand-btn" data-open-lightbox="slingbackouro" aria-label="Ampliar fotos de Slingback Ouro"><span class="expand-dot"></span> Ampliar</button>
+            </div>
+            <div class="thumbs-row" role="group" aria-label="Fotos de Slingback Ouro">
+            <button type="button" class="thumb-btn is-active" data-target="slingbackouro" data-index="0" aria-label="Ver foto 1"><img src="Imagens/slingback-ouro-1.jpg" alt=""></button>
+            <button type="button" class="thumb-btn" data-target="slingbackouro" data-index="1" aria-label="Ver foto 2"><img src="Imagens/slingback-ouro-2.jpg" alt=""></button>
+            <button type="button" class="thumb-btn" data-target="slingbackouro" data-index="2" aria-label="Ver foto 3"><img src="Imagens/slingback-ouro-3.jpg" alt=""></button>
+            </div>
+            <div class="product-body">
+              <h2 class="product-title">Slingback Ouro</h2>
+              <p class="product-desc">Slingback dourado de bico fino com aplicações de esferas douradas e tira delicada com fivela.</p>
+              <div class="price-box"><span class="price-main">R$ 129,90</span><span class="price-installment">consulte condições de pagamento</span></div>
+              <div class="size-selector"><span class="size-label">SELECIONE O TAMANHO:</span><div class="size-options" role="group" aria-label="Tamanhos disponíveis">
+                <button type="button" class="size-btn" data-size="34">34</button><button type="button" class="size-btn" data-size="35">35</button><button type="button" class="size-btn is-selected" data-size="36">36</button><button type="button" class="size-btn" data-size="37">37</button><button type="button" class="size-btn" data-size="38">38</button><button type="button" class="size-btn" data-size="39">39</button>
+              </div></div>
+              <a href="#" class="btn-whatsapp card-wa-btn" target="_blank" rel="noopener noreferrer"><span class="wa-icon" aria-hidden="true">💬</span> Comprar no WhatsApp</a>
+            </div>
+          </article>
+
+          <!-- PRODUTO 2: Sandália Aurora salto 8cm -->
+          <article class="product-card" data-category="sandalias" data-product="Sandália Aurora salto 8cm">
+            <div class="media-stage">
+              <div class="media-display" data-stage="aurora8">
+                <img
+                  src="Imagens/sandalia-aurora1.jpg"
+                  alt="Sandália Aurora salto 8cm - Foto 1"
+                  class="media-item is-active"
+                  loading="eager"
+                />
+                <img
+                  src="Imagens/sandalia-aurora2.jpg"
+                  alt="Sandália Aurora salto 8cm usada - Foto 2"
+                  class="media-item"
+                  loading="lazy"
+                />
+                <img
+                  src="Imagens/sandalia-aurora3.jpg"
+                  alt="Sandália Aurora salto 8cm - Foto 3"
+                  class="media-item"
+                  loading="lazy"
+                />
+                <video
+                  src="Imagens/sandalia-aurora-video.mp4"
+                  class="media-item"
+                  controls
+                  muted
+                  loop
+                  playsinline
+                  preload="metadata"
+                  aria-label="Vídeo da Sandália Aurora salto 8cm"
+                ></video>
+              </div>
+
+              <button
+                type="button"
+                class="expand-btn"
+                data-open-lightbox="aurora8"
+                aria-label="Ampliar mídia da Sandália Aurora salto 8cm"
+              >
+                <span class="expand-dot"></span> Ampliar
+              </button>
+            </div>
+
+            <!-- Miniaturas (3 fotos + vídeo do produto) -->
+            <div class="thumbs-row" role="group" aria-label="Miniaturas da Sandália Aurora salto 8cm">
+              <button type="button" class="thumb-btn is-active" data-target="aurora8" data-index="0" aria-label="Ver foto 1">
+                <img src="Imagens/sandalia-aurora1.jpg" alt="" loading="lazy" />
+              </button>
+              <button type="button" class="thumb-btn" data-target="aurora8" data-index="1" aria-label="Ver foto 2">
+                <img src="Imagens/sandalia-aurora2.jpg" alt="" loading="lazy" />
+              </button>
+              <button type="button" class="thumb-btn" data-target="aurora8" data-index="2" aria-label="Ver foto 3">
+                <img src="Imagens/sandalia-aurora3.jpg" alt="" loading="lazy" />
+              </button>
+              <button type="button" class="thumb-btn thumb-btn--video" data-target="aurora8" data-index="3" aria-label="Ver vídeo sandalia-aurora-video.mp4">
+                <video src="Imagens/sandalia-aurora-video.mp4" muted playsinline preload="metadata"></video>
+                <span class="video-badge">▶ Vídeo</span>
+              </button>
+            </div>
+
+            <div class="product-body">
+              <p class="slogan-highlight">“Um salto para chamar de seu”</p>
+              <h2 class="product-title">Sandália Aurora salto 8cm</h2>
+              <p class="product-desc">
+                Salto de 8cm com desenho marcante e encaixe firme no pé, pensada para valorizar produções especiais com confiança e elegância.
+              </p>
+
+              <div class="price-box">
+                <span class="price-main">R$ 139,90</span>
+                <span class="price-installment">em até 3x sem juros</span>
+              </div>
+
+              <div class="size-selector">
+                <span class="size-label">SELECIONE O TAMANHO:</span>
+                <div class="size-options" role="group" aria-label="Tamanhos disponíveis">
+                  <button type="button" class="size-btn" data-size="34">34</button>
+                  <button type="button" class="size-btn" data-size="35">35</button>
+                  <button type="button" class="size-btn is-selected" data-size="36">36</button>
+                  <button type="button" class="size-btn" data-size="37">37</button>
+                  <button type="button" class="size-btn" data-size="38">38</button>
+                  <button type="button" class="size-btn" data-size="39">39</button>
+                </div>
+              </div>
+
+              <a
+                href="#"
+                class="btn-whatsapp card-wa-btn"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="wa-icon" aria-hidden="true">💬</span>
+                Comprar no WhatsApp
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Novos modelos adicionados ao catálogo -->
+    <section class="catalog-section added-products" aria-label="Novos modelos Aurora">
+      <div class="container">
+        <div class="section-heading"><h2>Mais modelos para você</h2><p>Conheça as novidades da coleção Aurora</p></div>
+        <div class="products-grid">
+          <article class="product-card" data-category="sandalias" data-product="Sandália Luna White">
+            <div class="media-stage">
+              <div class="media-display" data-stage="sandalialunawhite">
+              <img src="Imagens/sandalia-luna-white-1.png" alt="Sandália Luna White - foto 1" class="media-item is-active" loading="eager">
+              </div>
+              <button type="button" class="expand-btn" data-open-lightbox="sandalialunawhite" aria-label="Ampliar fotos de Sandália Luna White"><span class="expand-dot"></span> Ampliar</button>
+            </div>
+            <div class="thumbs-row" role="group" aria-label="Fotos de Sandália Luna White">
+            <button type="button" class="thumb-btn is-active" data-target="sandalialunawhite" data-index="0" aria-label="Ver foto 1"><img src="Imagens/sandalia-luna-white-1.png" alt=""></button>
+            </div>
+            <div class="product-body">
+              <h2 class="product-title">Sandália Luna White</h2>
+              <p class="product-desc">Um modelo versátil e elegante, escolhido para complementar seus looks em diferentes ocasiões.</p>
+              <div class="price-box"><span class="price-main">R$ 125,00</span><span class="price-installment">consulte condições de pagamento</span></div>
+              <div class="size-selector"><span class="size-label">SELECIONE O TAMANHO:</span><div class="size-options" role="group" aria-label="Tamanhos disponíveis">
+                <button type="button" class="size-btn" data-size="34">34</button><button type="button" class="size-btn" data-size="35">35</button><button type="button" class="size-btn is-selected" data-size="36">36</button><button type="button" class="size-btn" data-size="37">37</button><button type="button" class="size-btn" data-size="38">38</button><button type="button" class="size-btn" data-size="39">39</button>
+              </div></div>
+              <a href="#" class="btn-whatsapp card-wa-btn" target="_blank" rel="noopener noreferrer"><span class="wa-icon" aria-hidden="true">💬</span> Comprar no WhatsApp</a>
+            </div>
+          </article>
+          <article class="product-card" data-category="sandalias" data-product="Rasteira Caramelo Tira Dourada">
+            <div class="media-stage">
+              <div class="media-display" data-stage="rasteiracaramelodourada">
+              <img src="Imagens/rasteira-caramelo-dourada-1.png" alt="Rasteira Caramelo Tira Dourada - foto 1" class="media-item is-active" loading="eager">
+              </div>
+              <button type="button" class="expand-btn" data-open-lightbox="rasteiracaramelodourada" aria-label="Ampliar fotos de Rasteira Caramelo Tira Dourada"><span class="expand-dot"></span> Ampliar</button>
+            </div>
+            <div class="thumbs-row" role="group" aria-label="Fotos de Rasteira Caramelo Tira Dourada">
+            <button type="button" class="thumb-btn is-active" data-target="rasteiracaramelodourada" data-index="0" aria-label="Ver foto 1"><img src="Imagens/rasteira-caramelo-dourada-1.png" alt=""></button>
+            </div>
+            <div class="product-body">
+              <h2 class="product-title">Rasteira Caramelo Tira Dourada</h2>
+              <p class="product-desc">Um modelo versátil e elegante, escolhido para complementar seus looks em diferentes ocasiões.</p>
+              <div class="price-box"><span class="price-main">R$ 79,90</span><span class="price-installment">consulte condições de pagamento</span></div>
+              <div class="size-selector"><span class="size-label">SELECIONE O TAMANHO:</span><div class="size-options" role="group" aria-label="Tamanhos disponíveis">
+                <button type="button" class="size-btn" data-size="34">34</button><button type="button" class="size-btn" data-size="35">35</button><button type="button" class="size-btn is-selected" data-size="36">36</button><button type="button" class="size-btn" data-size="37">37</button><button type="button" class="size-btn" data-size="38">38</button><button type="button" class="size-btn" data-size="39">39</button>
+              </div></div>
+              <a href="#" class="btn-whatsapp card-wa-btn" target="_blank" rel="noopener noreferrer"><span class="wa-icon" aria-hidden="true">💬</span> Comprar no WhatsApp</a>
+            </div>
+          </article>
+          <article class="product-card" data-category="sandalias" data-product="Chinelo Madri">
+            <div class="media-stage">
+              <div class="media-display" data-stage="chinelomadri">
+              <img src="Imagens/chinelo-madri-1.png" alt="Chinelo Madri - foto 1" class="media-item is-active" loading="eager">
+              <img src="Imagens/chinelo-madri-2.png" alt="Chinelo Madri - foto 2" class="media-item " loading="lazy">
+              </div>
+              <button type="button" class="expand-btn" data-open-lightbox="chinelomadri" aria-label="Ampliar fotos de Chinelo Madri"><span class="expand-dot"></span> Ampliar</button>
+            </div>
+            <div class="thumbs-row" role="group" aria-label="Fotos de Chinelo Madri">
+            <button type="button" class="thumb-btn is-active" data-target="chinelomadri" data-index="0" aria-label="Ver foto 1"><img src="Imagens/chinelo-madri-1.png" alt=""></button>
+            <button type="button" class="thumb-btn " data-target="chinelomadri" data-index="1" aria-label="Ver foto 2"><img src="Imagens/chinelo-madri-2.png" alt=""></button>
+            </div>
+            <div class="product-body">
+              <h2 class="product-title">Chinelo Madri</h2>
+              <p class="product-desc">Disponível em diferentes combinações de cores para você escolher sua favorita.</p>
+              <div class="price-box"><span class="price-main">R$ 69,90</span><span class="price-installment">consulte condições de pagamento</span></div>
+              <div class="size-selector"><span class="size-label">SELECIONE O TAMANHO:</span><div class="size-options" role="group" aria-label="Tamanhos disponíveis">
+                <button type="button" class="size-btn" data-size="34">34</button><button type="button" class="size-btn" data-size="35">35</button><button type="button" class="size-btn is-selected" data-size="36">36</button><button type="button" class="size-btn" data-size="37">37</button><button type="button" class="size-btn" data-size="38">38</button><button type="button" class="size-btn" data-size="39">39</button>
+              </div></div>
+              <a href="#" class="btn-whatsapp card-wa-btn" target="_blank" rel="noopener noreferrer"><span class="wa-icon" aria-hidden="true">💬</span> Comprar no WhatsApp</a>
+            </div>
+          </article>
+          <article class="product-card" data-category="sapatilhas" data-product="Slingback Roma Tela Preto">
+            <div class="media-stage">
+              <div class="media-display" data-stage="slingbackromapreto">
+              <img src="Imagens/slingback-roma-preto-1.png" alt="Slingback Roma Tela Preto - foto 1" class="media-item is-active" loading="eager">
+              <img src="Imagens/slingback-roma-preto-2.png" alt="Slingback Roma Tela Preto - foto 2" class="media-item " loading="lazy">
+              </div>
+              <button type="button" class="expand-btn" data-open-lightbox="slingbackromapreto" aria-label="Ampliar fotos de Slingback Roma Tela Preto"><span class="expand-dot"></span> Ampliar</button>
+            </div>
+            <div class="thumbs-row" role="group" aria-label="Fotos de Slingback Roma Tela Preto">
+            <button type="button" class="thumb-btn is-active" data-target="slingbackromapreto" data-index="0" aria-label="Ver foto 1"><img src="Imagens/slingback-roma-preto-1.png" alt=""></button>
+            <button type="button" class="thumb-btn " data-target="slingbackromapreto" data-index="1" aria-label="Ver foto 2"><img src="Imagens/slingback-roma-preto-2.png" alt=""></button>
+            </div>
+            <div class="product-body">
+              <h2 class="product-title">Slingback Roma Tela Preto</h2>
+              <p class="product-desc">Um modelo versátil e elegante, escolhido para complementar seus looks em diferentes ocasiões.</p>
+              <div class="price-box"><span class="price-main">R$ 110,00</span><span class="price-installment">consulte condições de pagamento</span></div>
+              <div class="size-selector"><span class="size-label">SELECIONE O TAMANHO:</span><div class="size-options" role="group" aria-label="Tamanhos disponíveis">
+                <button type="button" class="size-btn" data-size="34">34</button><button type="button" class="size-btn" data-size="35">35</button><button type="button" class="size-btn is-selected" data-size="36">36</button><button type="button" class="size-btn" data-size="37">37</button><button type="button" class="size-btn" data-size="38">38</button><button type="button" class="size-btn" data-size="39">39</button>
+              </div></div>
+              <a href="#" class="btn-whatsapp card-wa-btn" target="_blank" rel="noopener noreferrer"><span class="wa-icon" aria-hidden="true">💬</span> Comprar no WhatsApp</a>
+            </div>
+          </article>
+          <article class="product-card" data-category="sandalias" data-product="Sandália Lisboa">
+            <div class="media-stage">
+              <div class="media-display" data-stage="sandalialisboa">
+              <img src="Imagens/sandalia-lisboa-1.png" alt="Sandália Lisboa - foto 1" class="media-item is-active" loading="eager">
+              <img src="Imagens/sandalia-lisboa-2.png" alt="Sandália Lisboa - foto 2" class="media-item " loading="lazy">
+              </div>
+              <button type="button" class="expand-btn" data-open-lightbox="sandalialisboa" aria-label="Ampliar fotos de Sandália Lisboa"><span class="expand-dot"></span> Ampliar</button>
+            </div>
+            <div class="thumbs-row" role="group" aria-label="Fotos de Sandália Lisboa">
+            <button type="button" class="thumb-btn is-active" data-target="sandalialisboa" data-index="0" aria-label="Ver foto 1"><img src="Imagens/sandalia-lisboa-1.png" alt=""></button>
+            <button type="button" class="thumb-btn " data-target="sandalialisboa" data-index="1" aria-label="Ver foto 2"><img src="Imagens/sandalia-lisboa-2.png" alt=""></button>
+            </div>
+            <div class="product-body">
+              <h2 class="product-title">Sandália Lisboa</h2>
+              <p class="product-desc">Modelo disponível nas cores preta e marrom.</p>
+              <div class="price-box"><span class="price-main">R$ 139,90</span><span class="price-installment">consulte condições de pagamento</span></div>
+              <div class="size-selector"><span class="size-label">SELECIONE O TAMANHO:</span><div class="size-options" role="group" aria-label="Tamanhos disponíveis">
+                <button type="button" class="size-btn" data-size="34">34</button><button type="button" class="size-btn" data-size="35">35</button><button type="button" class="size-btn is-selected" data-size="36">36</button><button type="button" class="size-btn" data-size="37">37</button><button type="button" class="size-btn" data-size="38">38</button><button type="button" class="size-btn" data-size="39">39</button>
+              </div></div>
+              <a href="#" class="btn-whatsapp card-wa-btn" target="_blank" rel="noopener noreferrer"><span class="wa-icon" aria-hidden="true">💬</span> Comprar no WhatsApp</a>
+            </div>
+          </article>
+          <article class="product-card" data-category="sapatilhas" data-product="Sapatilha Primavera">
+            <div class="media-stage">
+              <div class="media-display" data-stage="sapatilhaprimavera">
+              <img src="Imagens/sapatilha-primavera-1.png" alt="Sapatilha Primavera - foto 1" class="media-item is-active" loading="eager">
+              </div>
+              <button type="button" class="expand-btn" data-open-lightbox="sapatilhaprimavera" aria-label="Ampliar fotos de Sapatilha Primavera"><span class="expand-dot"></span> Ampliar</button>
+            </div>
+            <div class="thumbs-row" role="group" aria-label="Fotos de Sapatilha Primavera">
+            <button type="button" class="thumb-btn is-active" data-target="sapatilhaprimavera" data-index="0" aria-label="Ver foto 1"><img src="Imagens/sapatilha-primavera-1.png" alt=""></button>
+            </div>
+            <div class="product-body">
+              <h2 class="product-title">Sapatilha Primavera</h2>
+              <p class="product-desc">Um modelo versátil e elegante, escolhido para complementar seus looks em diferentes ocasiões.</p>
+              <div class="price-box"><span class="price-main">R$ 110,00</span><span class="price-installment">consulte condições de pagamento</span></div>
+              <div class="size-selector"><span class="size-label">SELECIONE O TAMANHO:</span><div class="size-options" role="group" aria-label="Tamanhos disponíveis">
+                <button type="button" class="size-btn" data-size="34">34</button><button type="button" class="size-btn" data-size="35">35</button><button type="button" class="size-btn is-selected" data-size="36">36</button><button type="button" class="size-btn" data-size="37">37</button><button type="button" class="size-btn" data-size="38">38</button><button type="button" class="size-btn" data-size="39">39</button>
+              </div></div>
+              <a href="#" class="btn-whatsapp card-wa-btn" target="_blank" rel="noopener noreferrer"><span class="wa-icon" aria-hidden="true">💬</span> Comprar no WhatsApp</a>
+            </div>
+          </article>
+          <article class="product-card" data-category="sandalias" data-product="Sandália Lorena">
+            <div class="media-stage">
+              <div class="media-display" data-stage="sandalialorena">
+              <img src="Imagens/sandalia-lorena-1.png" alt="Sandália Lorena - foto 1" class="media-item is-active" loading="eager">
+              <img src="Imagens/sandalia-lorena-2.png" alt="Sandália Lorena - foto 2" class="media-item " loading="lazy">
+              </div>
+              <button type="button" class="expand-btn" data-open-lightbox="sandalialorena" aria-label="Ampliar fotos de Sandália Lorena"><span class="expand-dot"></span> Ampliar</button>
+            </div>
+            <div class="thumbs-row" role="group" aria-label="Fotos de Sandália Lorena">
+            <button type="button" class="thumb-btn is-active" data-target="sandalialorena" data-index="0" aria-label="Ver foto 1"><img src="Imagens/sandalia-lorena-1.png" alt=""></button>
+            <button type="button" class="thumb-btn " data-target="sandalialorena" data-index="1" aria-label="Ver foto 2"><img src="Imagens/sandalia-lorena-2.png" alt=""></button>
+            </div>
+            <div class="product-body">
+              <h2 class="product-title">Sandália Lorena</h2>
+              <p class="product-desc">Um modelo versátil e elegante, escolhido para complementar seus looks em diferentes ocasiões.</p>
+              <div class="price-box"><span class="price-main">R$ 120,00</span><span class="price-installment">consulte condições de pagamento</span></div>
+              <div class="size-selector"><span class="size-label">SELECIONE O TAMANHO:</span><div class="size-options" role="group" aria-label="Tamanhos disponíveis">
+                <button type="button" class="size-btn" data-size="34">34</button><button type="button" class="size-btn" data-size="35">35</button><button type="button" class="size-btn is-selected" data-size="36">36</button><button type="button" class="size-btn" data-size="37">37</button><button type="button" class="size-btn" data-size="38">38</button><button type="button" class="size-btn" data-size="39">39</button>
+              </div></div>
+              <a href="#" class="btn-whatsapp card-wa-btn" target="_blank" rel="noopener noreferrer"><span class="wa-icon" aria-hidden="true">💬</span> Comprar no WhatsApp</a>
+            </div>
+          </article>
+          <article class="product-card" data-category="sapatilhas" data-product="Bella Gold">
+            <div class="media-stage">
+              <div class="media-display" data-stage="bellagold">
+              <img src="Imagens/bella-gold-1.png" alt="Bella Gold - foto 1" class="media-item is-active" loading="eager">
+              <img src="Imagens/bella-gold-2.png" alt="Bella Gold - foto 2" class="media-item " loading="lazy">
+              </div>
+              <button type="button" class="expand-btn" data-open-lightbox="bellagold" aria-label="Ampliar fotos de Bella Gold"><span class="expand-dot"></span> Ampliar</button>
+            </div>
+            <div class="thumbs-row" role="group" aria-label="Fotos de Bella Gold">
+            <button type="button" class="thumb-btn is-active" data-target="bellagold" data-index="0" aria-label="Ver foto 1"><img src="Imagens/bella-gold-1.png" alt=""></button>
+            <button type="button" class="thumb-btn " data-target="bellagold" data-index="1" aria-label="Ver foto 2"><img src="Imagens/bella-gold-2.png" alt=""></button>
+            </div>
+            <div class="product-body">
+              <h2 class="product-title">Bella Gold</h2>
+              <p class="product-desc">Sapatilha dourada com detalhe de laço, ideal para dar um toque especial ao visual.</p>
+              <div class="price-box"><span class="price-main">R$ 89,90</span><span class="price-installment">consulte condições de pagamento</span></div>
+              <div class="size-selector"><span class="size-label">SELECIONE O TAMANHO:</span><div class="size-options" role="group" aria-label="Tamanhos disponíveis">
+                <button type="button" class="size-btn" data-size="34">34</button><button type="button" class="size-btn" data-size="35">35</button><button type="button" class="size-btn is-selected" data-size="36">36</button><button type="button" class="size-btn" data-size="37">37</button><button type="button" class="size-btn" data-size="38">38</button><button type="button" class="size-btn" data-size="39">39</button>
+              </div></div>
+              <a href="#" class="btn-whatsapp card-wa-btn" target="_blank" rel="noopener noreferrer"><span class="wa-icon" aria-hidden="true">💬</span> Comprar no WhatsApp</a>
+            </div>
+          </article>
+          <article class="product-card" data-category="sapatilhas" data-product="Sapatilha Brenda">
+            <div class="media-stage">
+              <div class="media-display" data-stage="sapatilhabrenda">
+              <img src="Imagens/sapatilha-brenda-1.jpg" alt="Sapatilha Brenda - foto 1" class="media-item is-active" loading="eager">
+              <img src="Imagens/sapatilha-brenda-2.jpg" alt="Sapatilha Brenda - foto 2" class="media-item" loading="lazy">
+              </div>
+              <button type="button" class="expand-btn" data-open-lightbox="sapatilhabrenda" aria-label="Ampliar fotos de Sapatilha Brenda"><span class="expand-dot"></span> Ampliar</button>
+            </div>
+            <div class="thumbs-row" role="group" aria-label="Fotos de Sapatilha Brenda">
+            <button type="button" class="thumb-btn is-active" data-target="sapatilhabrenda" data-index="0" aria-label="Ver foto 1"><img src="Imagens/sapatilha-brenda-1.jpg" alt=""></button>
+            <button type="button" class="thumb-btn" data-target="sapatilhabrenda" data-index="1" aria-label="Ver foto 2"><img src="Imagens/sapatilha-brenda-2.jpg" alt=""></button>
+            </div>
+            <div class="product-body">
+              <h2 class="product-title">Sapatilha Brenda</h2>
+              <p class="product-desc">Sapatilha em tela vermelha com tira e fivela dourada, leve e cheia de personalidade para seus looks.</p>
+              <div class="price-box"><span class="price-main">R$ 129,90</span><span class="price-installment">consulte condições de pagamento</span></div>
+              <div class="size-selector"><span class="size-label">SELECIONE O TAMANHO:</span><div class="size-options" role="group" aria-label="Tamanhos disponíveis">
+                <button type="button" class="size-btn" data-size="34">34</button><button type="button" class="size-btn" data-size="35">35</button><button type="button" class="size-btn is-selected" data-size="36">36</button><button type="button" class="size-btn" data-size="37">37</button><button type="button" class="size-btn" data-size="38">38</button><button type="button" class="size-btn" data-size="39">39</button>
+              </div></div>
+              <a href="#" class="btn-whatsapp card-wa-btn" target="_blank" rel="noopener noreferrer"><span class="wa-icon" aria-hidden="true">💬</span> Comprar no WhatsApp</a>
+            </div>
+          </article>
+          <article class="product-card" data-category="sandalias" data-product="Rasteiras H">
+            <div class="media-stage">
+              <div class="media-display" data-stage="rasteirash">
+              <img src="Imagens/rasteiras-h-1.jpg" alt="Rasteiras H - foto 1" class="media-item is-active" loading="eager">
+              <img src="Imagens/rasteiras-h-2.jpg" alt="Rasteiras H - foto 2" class="media-item" loading="lazy">
+              <img src="Imagens/rasteiras-h-3.jpg" alt="Rasteiras H - foto 3" class="media-item" loading="lazy">
+              </div>
+              <button type="button" class="expand-btn" data-open-lightbox="rasteirash" aria-label="Ampliar fotos de Rasteiras H"><span class="expand-dot"></span> Ampliar</button>
+            </div>
+            <div class="thumbs-row" role="group" aria-label="Fotos de Rasteiras H">
+            <button type="button" class="thumb-btn is-active" data-target="rasteirash" data-index="0" aria-label="Ver foto 1"><img src="Imagens/rasteiras-h-1.jpg" alt=""></button>
+            <button type="button" class="thumb-btn" data-target="rasteirash" data-index="1" aria-label="Ver foto 2"><img src="Imagens/rasteiras-h-2.jpg" alt=""></button>
+            <button type="button" class="thumb-btn" data-target="rasteirash" data-index="2" aria-label="Ver foto 3"><img src="Imagens/rasteiras-h-3.jpg" alt=""></button>
+            </div>
+            <div class="product-body">
+              <h2 class="product-title">Rasteiras H</h2>
+              <p class="product-desc">Rasteira prática com tira em formato de H, disponível em diferentes acabamentos e cores para o dia a dia.</p>
+              <div class="price-box"><span class="price-main">R$ 79,90</span><span class="price-installment">consulte condições de pagamento</span></div>
+              <div class="size-selector"><span class="size-label">SELECIONE O TAMANHO:</span><div class="size-options" role="group" aria-label="Tamanhos disponíveis">
+                <button type="button" class="size-btn" data-size="34">34</button><button type="button" class="size-btn" data-size="35">35</button><button type="button" class="size-btn is-selected" data-size="36">36</button><button type="button" class="size-btn" data-size="37">37</button><button type="button" class="size-btn" data-size="38">38</button><button type="button" class="size-btn" data-size="39">39</button>
+              </div></div>
+              <a href="#" class="btn-whatsapp card-wa-btn" target="_blank" rel="noopener noreferrer"><span class="wa-icon" aria-hidden="true">💬</span> Comprar no WhatsApp</a>
+            </div>
+          </article>
+          <article class="product-card" data-category="sandalias" data-product="Sandália Croco">
+            <div class="media-stage">
+              <div class="media-display" data-stage="sandaliacroco">
+              <img src="Imagens/sandalia-croco-1.jpg" alt="Sandália Croco - foto 1" class="media-item is-active" loading="eager">
+              </div>
+              <button type="button" class="expand-btn" data-open-lightbox="sandaliacroco" aria-label="Ampliar fotos de Sandália Croco"><span class="expand-dot"></span> Ampliar</button>
+            </div>
+            <div class="thumbs-row" role="group" aria-label="Fotos de Sandália Croco">
+            <button type="button" class="thumb-btn is-active" data-target="sandaliacroco" data-index="0" aria-label="Ver foto 1"><img src="Imagens/sandalia-croco-1.jpg" alt=""></button>
+            </div>
+            <div class="product-body">
+              <h2 class="product-title">Sandália Croco</h2>
+              <p class="product-desc">Sandália preta com textura croco, salto bloco confortável e tira no tornozelo para composições sofisticadas.</p>
+              <div class="price-box"><span class="price-main">R$ 120,00</span><span class="price-installment">consulte condições de pagamento</span></div>
+              <div class="size-selector"><span class="size-label">SELECIONE O TAMANHO:</span><div class="size-options" role="group" aria-label="Tamanhos disponíveis">
+                <button type="button" class="size-btn" data-size="34">34</button><button type="button" class="size-btn" data-size="35">35</button><button type="button" class="size-btn is-selected" data-size="36">36</button><button type="button" class="size-btn" data-size="37">37</button><button type="button" class="size-btn" data-size="38">38</button><button type="button" class="size-btn" data-size="39">39</button>
+              </div></div>
+              <a href="#" class="btn-whatsapp card-wa-btn" target="_blank" rel="noopener noreferrer"><span class="wa-icon" aria-hidden="true">💬</span> Comprar no WhatsApp</a>
+            </div>
+          </article>
+          <article class="product-card" data-category="sapatilhas" data-product="Scarpin Itália">
+            <div class="media-stage">
+              <div class="media-display" data-stage="scarpinitalia">
+              <img src="Imagens/scarpin-italia-1.jpg" alt="Scarpin Itália - foto 1" class="media-item is-active" loading="eager">
+              <img src="Imagens/scarpin-italia-2.jpg" alt="Scarpin Itália - foto 2" class="media-item" loading="lazy">
+              </div>
+              <button type="button" class="expand-btn" data-open-lightbox="scarpinitalia" aria-label="Ampliar fotos de Scarpin Itália"><span class="expand-dot"></span> Ampliar</button>
+            </div>
+            <div class="thumbs-row" role="group" aria-label="Fotos de Scarpin Itália">
+            <button type="button" class="thumb-btn is-active" data-target="scarpinitalia" data-index="0" aria-label="Ver foto 1"><img src="Imagens/scarpin-italia-1.jpg" alt=""></button>
+            <button type="button" class="thumb-btn" data-target="scarpinitalia" data-index="1" aria-label="Ver foto 2"><img src="Imagens/scarpin-italia-2.jpg" alt=""></button>
+            </div>
+            <div class="product-body">
+              <h2 class="product-title">Scarpin Itália</h2>
+              <p class="product-desc">Scarpin slingback preto de bico fino com palmilha bege e fivela ajustável, clássico e elegante.</p>
+              <div class="price-box"><span class="price-main">R$ 129,90</span><span class="price-installment">consulte condições de pagamento</span></div>
+              <div class="size-selector"><span class="size-label">SELECIONE O TAMANHO:</span><div class="size-options" role="group" aria-label="Tamanhos disponíveis">
+                <button type="button" class="size-btn" data-size="34">34</button><button type="button" class="size-btn" data-size="35">35</button><button type="button" class="size-btn is-selected" data-size="36">36</button><button type="button" class="size-btn" data-size="37">37</button><button type="button" class="size-btn" data-size="38">38</button><button type="button" class="size-btn" data-size="39">39</button>
+              </div></div>
+              <a href="#" class="btn-whatsapp card-wa-btn" target="_blank" rel="noopener noreferrer"><span class="wa-icon" aria-hidden="true">💬</span> Comprar no WhatsApp</a>
+            </div>
+          </article>
+          <article class="product-card" data-category="sandalias" data-product="Sandália Rasteira Ouro Velho">
+            <div class="media-stage">
+              <div class="media-display" data-stage="sandaliarasteiraourovelho">
+              <img src="Imagens/sandalia-rasteira-ouro-velho-1.jpg" alt="Sandália Rasteira Ouro Velho - foto 1" class="media-item is-active" loading="eager">
+              </div>
+              <button type="button" class="expand-btn" data-open-lightbox="sandaliarasteiraourovelho" aria-label="Ampliar fotos de Sandália Rasteira Ouro Velho"><span class="expand-dot"></span> Ampliar</button>
+            </div>
+            <div class="thumbs-row" role="group" aria-label="Fotos de Sandália Rasteira Ouro Velho">
+            <button type="button" class="thumb-btn is-active" data-target="sandaliarasteiraourovelho" data-index="0" aria-label="Ver foto 1"><img src="Imagens/sandalia-rasteira-ouro-velho-1.jpg" alt=""></button>
+            </div>
+            <div class="product-body">
+              <h2 class="product-title">Sandália Rasteira Ouro Velho</h2>
+              <p class="product-desc">Rasteira metalizada no tom ouro velho com tiras finas e bico quadrado, leve e versátil.</p>
+              <div class="price-box"><span class="price-main">R$ 79,90</span><span class="price-installment">consulte condições de pagamento</span></div>
+              <div class="size-selector"><span class="size-label">SELECIONE O TAMANHO:</span><div class="size-options" role="group" aria-label="Tamanhos disponíveis">
+                <button type="button" class="size-btn" data-size="34">34</button><button type="button" class="size-btn" data-size="35">35</button><button type="button" class="size-btn is-selected" data-size="36">36</button><button type="button" class="size-btn" data-size="37">37</button><button type="button" class="size-btn" data-size="38">38</button><button type="button" class="size-btn" data-size="39">39</button>
+              </div></div>
+              <a href="#" class="btn-whatsapp card-wa-btn" target="_blank" rel="noopener noreferrer"><span class="wa-icon" aria-hidden="true">💬</span> Comprar no WhatsApp</a>
+            </div>
+          </article>
+          <article class="product-card" data-category="sandalias" data-product="Sandália Ouro">
+            <div class="media-stage">
+              <div class="media-display" data-stage="sandaliaouro">
+              <img src="Imagens/sandalia-ouro-1.jpg" alt="Sandália Ouro - foto 1" class="media-item is-active" loading="eager">
+              <img src="Imagens/sandalia-ouro-2.jpg" alt="Sandália Ouro - foto 2" class="media-item" loading="lazy">
+              <img src="Imagens/sandalia-ouro-3.jpg" alt="Sandália Ouro - foto 3" class="media-item" loading="lazy">
+              </div>
+              <button type="button" class="expand-btn" data-open-lightbox="sandaliaouro" aria-label="Ampliar fotos de Sandália Ouro"><span class="expand-dot"></span> Ampliar</button>
+            </div>
+            <div class="thumbs-row" role="group" aria-label="Fotos de Sandália Ouro">
+            <button type="button" class="thumb-btn is-active" data-target="sandaliaouro" data-index="0" aria-label="Ver foto 1"><img src="Imagens/sandalia-ouro-1.jpg" alt=""></button>
+            <button type="button" class="thumb-btn" data-target="sandaliaouro" data-index="1" aria-label="Ver foto 2"><img src="Imagens/sandalia-ouro-2.jpg" alt=""></button>
+            <button type="button" class="thumb-btn" data-target="sandaliaouro" data-index="2" aria-label="Ver foto 3"><img src="Imagens/sandalia-ouro-3.jpg" alt=""></button>
+            </div>
+            <div class="product-body">
+              <h2 class="product-title">Sandália Ouro</h2>
+              <p class="product-desc">Sandália dourada de tiras finas, bico quadrado e salto taça baixo para brilhar com conforto.</p>
+              <div class="price-box"><span class="price-main">R$ 129,90</span><span class="price-installment">consulte condições de pagamento</span></div>
+              <div class="size-selector"><span class="size-label">SELECIONE O TAMANHO:</span><div class="size-options" role="group" aria-label="Tamanhos disponíveis">
+                <button type="button" class="size-btn" data-size="34">34</button><button type="button" class="size-btn" data-size="35">35</button><button type="button" class="size-btn is-selected" data-size="36">36</button><button type="button" class="size-btn" data-size="37">37</button><button type="button" class="size-btn" data-size="38">38</button><button type="button" class="size-btn" data-size="39">39</button>
+              </div></div>
+              <a href="#" class="btn-whatsapp card-wa-btn" target="_blank" rel="noopener noreferrer"><span class="wa-icon" aria-hidden="true">💬</span> Comprar no WhatsApp</a>
+            </div>
+          </article>
+          <!-- PRODUTO 1: Sapatilha Toscana em tela caramelo -->
+          <article class="product-card" data-category="sapatilhas" data-product="Sapatilha Toscana em tela caramelo">
+            <div class="media-stage">
+              <div class="media-display" data-stage="toscana">
+                <img
+                  src="Imagens/caramelo1.jpg"
+                  alt="Sapatilha Toscana em tela caramelo - Foto 1"
+                  class="media-item is-active"
+                  loading="eager"
+                />
+                <img
+                  src="Imagens/caramelo2.jpg"
+                  alt="Sapatilha Toscana em tela caramelo - Foto 2"
+                  class="media-item"
+                  loading="lazy"
+                />
+                <img
+                  src="Imagens/caramelo3.jpg"
+                  alt="Sapatilha Toscana em tela caramelo - Foto 3"
+                  class="media-item"
+                  loading="lazy"
+                />
+                <video
+                  src="Imagens/caramelo-video.mp4"
+                  class="media-item"
+                  controls
+                  muted
+                  loop
+                  playsinline
+                  preload="metadata"
+                  aria-label="Vídeo da Sapatilha Toscana em tela caramelo"
+                ></video>
+              </div>
+
+              <button
+                type="button"
+                class="expand-btn"
+                data-open-lightbox="toscana"
+                aria-label="Ampliar mídia da Sapatilha Toscana em tela caramelo"
+              >
+                <span class="expand-dot"></span> Ampliar
+              </button>
+            </div>
+
+            <!-- Miniaturas (3 fotos + vídeo do produto) -->
+            <div class="thumbs-row" role="group" aria-label="Miniaturas da Sapatilha Toscana em tela caramelo">
+              <button type="button" class="thumb-btn is-active" data-target="toscana" data-index="0" aria-label="Ver foto 1">
+                <img src="Imagens/caramelo1.jpg" alt="" loading="lazy" />
+              </button>
+              <button type="button" class="thumb-btn" data-target="toscana" data-index="1" aria-label="Ver foto 2">
+                <img src="Imagens/caramelo2.jpg" alt="" loading="lazy" />
+              </button>
+              <button type="button" class="thumb-btn" data-target="toscana" data-index="2" aria-label="Ver foto 3">
+                <img src="Imagens/caramelo3.jpg" alt="" loading="lazy" />
+              </button>
+              <button type="button" class="thumb-btn thumb-btn--video" data-target="toscana" data-index="3" aria-label="Ver vídeo caramelo-video.mp4">
+                <video src="Imagens/caramelo-video.mp4" muted playsinline preload="metadata"></video>
+                <span class="video-badge">▶ Vídeo</span>
+              </button>
+            </div>
+
+            <div class="product-body">
+              <h2 class="product-title">Sapatilha Toscana em tela caramelo</h2>
+              <p class="product-desc">
+                Leveza e frescor com trama em tela no tom caramelo, perfeita para composições versáteis do dia a dia com toque elegante.
+              </p>
+
+              <div class="price-box">
+                <span class="price-main">R$ 129,90</span>
+                <span class="price-installment">ou em até 3x sem juros</span>
+              </div>
+
+              <div class="size-selector">
+                <span class="size-label">SELECIONE O TAMANHO:</span>
+                <div class="size-options" role="group" aria-label="Tamanhos disponíveis">
+                  <button type="button" class="size-btn" data-size="34">34</button>
+                  <button type="button" class="size-btn" data-size="35">35</button>
+                  <button type="button" class="size-btn is-selected" data-size="36">36</button>
+                  <button type="button" class="size-btn" data-size="37">37</button>
+                  <button type="button" class="size-btn" data-size="38">38</button>
+                  <button type="button" class="size-btn" data-size="39">39</button>
+                </div>
+              </div>
+
+              <a
+                href="#"
+                class="btn-whatsapp card-wa-btn"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="wa-icon" aria-hidden="true">💬</span>
+                Comprar no WhatsApp
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Destaque exclusivo para o slogan da sandália -->
+    <section class="slogan-banner" aria-label="Destaque do slogan">
+      <div class="container slogan-banner__inner">
+        <span class="slogan-eyebrow">SANDÁLIA AURORA SALTO 8CM</span>
+        <blockquote class="slogan-quote">“Um salto para chamar de seu”</blockquote>
+        <p class="slogan-sub">
+          Sandália Aurora salto 8cm — R$ 139,90 em até 3x sem juros.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé escuro no estilo da referência -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <h2>Gostou de algum modelo?</h2>
+      <p>Entre em contato conosco para consultar tamanhos e fazer seu pedido!</p>
+      <a
+        href="https://wa.me/5519993961821?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Aurora%20Cal%C3%A7ados%20e%20gostaria%20de%20atendimento."
+        class="btn-whatsapp footer-wa-btn"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span class="wa-icon" aria-hidden="true">💬</span>
+        Falar no WhatsApp (19) 99396-1821
+      </a>
+    </div>
+  </footer>
+
+  <!-- Modal Lightbox para ampliar foto ou vídeo -->
+  <div class="lightbox" id="mediaLightbox" aria-hidden="true" role="dialog" aria-label="Visualização ampliada">
+    <div class="lightbox__backdrop" data-close-lightbox></div>
+    <div class="lightbox__content">
+      <button type="button" class="lightbox__close" data-close-lightbox aria-label="Fechar visualização">✕</button>
+      <div class="lightbox__media" id="lightboxMediaContainer"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
